@@ -3,3 +3,12 @@ body {
     margin: 0;
     background: #1e1e2f;
     color: #f5f5f5;
+    }
+
+    header {
+    background: #4a148c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 24px;
+}
